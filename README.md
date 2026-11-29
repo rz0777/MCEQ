@@ -1,4 +1,4 @@
-# Fine-tuning completo × LoRA × modelo base na correção automática de bugs em Java
+# An observational analysis of the impact of Full Fine-Tuning vs. LoRA vs. PTM (preliminary results)
 
 Reanálise pareada de resultados públicos (MCEQ 12576, PUC-Campinas, 2026/2). Não há coleta própria nem execução de modelos ou benchmarks.
 
