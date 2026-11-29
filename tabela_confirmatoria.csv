@@ -1,0 +1,10 @@
+benchmark,referencia,comparado,n_bugs,corrigidos_ref,corrigidos_comp,so_comparado,so_referencia,dif_pp,ic95_inf,ic95_sup,p_valor,alternativa,hipotese,familia,alfa,rejeita_H0
+defects4j,CodeLlama-7b-Instruct-hf,CodeLlama-7b-Instruct-hf__1epoch__30K,214,31,85,62,8,25.2,18.2,32.2,9.13e-12,greater,H1a,CodeLlama-7b-Instruct-hf,0.0083,True
+defects4j,Meta-Llama-3.1-8B-Instruct,Meta-Llama-3.1-8B-Instruct__1epoch__30K,214,28,85,63,6,26.6,20.1,33.2,2.24e-13,greater,H1a,Meta-Llama-3.1-8B-Instruct,0.0083,True
+defects4j,deepseek-coder-6.7b-instruct,deepseek-coder-6.7b-instruct__1epoch__30K,214,24,109,87,2,39.7,32.7,46.3,6.47e-24,greater,H1a,deepseek-coder-6.7b-instruct,0.0083,True
+defects4j,CodeLlama-7b-Instruct-hf,CodeLlama-7b-Instruct-hf__1epoch__lora__30K,214,31,89,64,6,27.1,20.6,33.6,1.22e-13,greater,H1b,CodeLlama-7b-Instruct-hf,0.0083,True
+defects4j,Meta-Llama-3.1-8B-Instruct,Meta-Llama-3.1-8B-Instruct__1epoch__lora__30K,214,28,93,70,5,30.4,23.4,36.9,4.91e-16,greater,H1b,Meta-Llama-3.1-8B-Instruct,0.0083,True
+defects4j,deepseek-coder-6.7b-instruct,deepseek-coder-6.7b-instruct__1epoch__lora__30K,214,24,81,60,3,26.6,20.1,33.2,4.52e-15,greater,H1b,deepseek-coder-6.7b-instruct,0.0083,True
+defects4j,CodeLlama-7b-Instruct-hf__1epoch__30K,CodeLlama-7b-Instruct-hf__1epoch__lora__30K,215,85,89,23,19,1.9,-4.2,7.9,0.644,two-sided,H2,CodeLlama-7b-Instruct-hf,0.0167,False
+defects4j,Meta-Llama-3.1-8B-Instruct__1epoch__30K,Meta-Llama-3.1-8B-Instruct__1epoch__lora__30K,214,85,93,28,20,3.7,-2.3,9.8,0.312,two-sided,H2,Meta-Llama-3.1-8B-Instruct,0.0167,False
+defects4j,deepseek-coder-6.7b-instruct__1epoch__30K,deepseek-coder-6.7b-instruct__1epoch__lora__30K,214,109,81,10,38,-13.1,-19.2,-7.0,6.17e-05,two-sided,H2,deepseek-coder-6.7b-instruct,0.0167,True
